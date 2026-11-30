@@ -99,6 +99,10 @@ export const homeFaqs: HomeFaq[] = [
     a: "Around 90 days from deposit to move-in for most homes. On-site setup is quick: an X-Fold unfolds in minutes, an expandable home is set up the day it arrives, and cabins and capsules arrive fully built and are placed onto a prepared site.",
   },
   {
+    q: "Are your homes plug and play?",
+    a: "Close to it, depending on the range. Cabins and capsules arrive fully built and are placed onto a prepared site; on a cabin, only the final connections to water, electricity and sewerage remain. An X-Fold comes with its electrics already in, ready to connect, but no plumbing. The base, the connections, transport to your site and VAT come on top of the unit price, and connecting the wiring needs a certificate of compliance from a registered electrician.",
+  },
+  {
     q: "Do prices include VAT?",
     a: `No. All prices on this site exclude VAT. The homes range starts at ${formatZAR(lowestStartingPrice)} ex VAT for an X-Fold and extends to ${formatZAR(houseHighPrice)} ex VAT for the ${dearestHouse.variant?.size} ${dearestName} glamping capsule.`,
   },
