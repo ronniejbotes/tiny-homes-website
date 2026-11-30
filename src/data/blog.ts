@@ -833,11 +833,11 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "What a conventional build costs per square metre" },
       {
         type: "p",
-        text: `There is no single national number, and anyone who gives you one is rounding hard. The 2025 building-cost estimates ooba publishes for each province put most of them in the region of **R10 000 to R15 000 per square metre**, so that is the band we use for a mid-range conventional home, with budget builds below that and luxury finishes well above. It varies by province, by finish level, and by how much of the site work is already done.`,
+        text: `There is no single national number, and anyone who gives you one is rounding hard. The 2025 building-cost estimates ooba publishes for each province put most of them in the region of **R10\u00a0000 to R15\u00a0000 per square metre**, so that is the band we use for a mid-range conventional home, with budget builds below that and luxury finishes well above. It varies by province, by finish level, and by how much of the site work is already done.`,
       },
       {
         type: "p",
-        text: `Two things to hold on to about that number. It is a **construction** rate: it does not include the land, and it frequently excludes professional fees, municipal connections and site works. And it is an average of an enormous range: the same 40 m² in the same suburb can differ by a factor of two depending on the specification.`,
+        text: `Two things to hold on to about that number. It is a **construction** rate: it does not include the land, and it frequently excludes professional fees, municipal connections and site works. And it is an average of an enormous range: the same 40\u00a0m² in the same suburb can differ by a factor of two depending on the specification.`,
       },
 
       { type: "h2", text: "What our units cost per square metre" },
@@ -846,12 +846,12 @@ export const blogPosts: BlogPost[] = [
         caption: "Tiny Homes SA units by rand per square metre, ex VAT",
         head: ["Unit", "Floor area", "Price ex VAT", "Per m²", "What that buys"],
         rows: [
-          ["X-Fold", "15 m²", R(folding), perM2("folding-homes"), "Insulated shell, electrics only, no plumbing"],
-          ["Expandable 37 m²", "37 m²", R(expandable6m), perM2("expandable-homes", "b20"), "2 or 3 bedrooms, fitted bathroom, stainless-steel kitchen, no appliances"],
-          ["Expandable 74 m²", "74 m²", R(expandable12m), perM2("expandable-homes", "b40"), "2 to 4 bedrooms, fitted bathroom, stainless-steel kitchen, no appliances"],
-          ["Apple Cabin", "13 m²", R(apple), perM2("apple-cabins", "apple-5-8"), "Panoramic glass, luxury bathroom fittings"],
-          ["Nature Cabin", "21 m² + terrace", R(nature), perM2("nature-cabins"), "Fitted bathroom, polyurethane insulation, double glazing; kitchen, aircon and water heater not included"],
-          ["Glamping Capsule", "18.6 m²", R(capsule), perM2("glamping-capsules", "capsule-5-85"), "270° glazing, premium bathroom, geyser"],
+          ["X-Fold", "15\u00a0m²", R(folding), perM2("folding-homes"), "Insulated shell, electrics only, no plumbing"],
+          ["Expandable 37\u00a0m²", "37\u00a0m²", R(expandable6m), perM2("expandable-homes", "b20"), "2 or 3 bedrooms, fitted bathroom, stainless-steel kitchen, no appliances"],
+          ["Expandable 74\u00a0m²", "74\u00a0m²", R(expandable12m), perM2("expandable-homes", "b40"), "2 to 4 bedrooms, fitted bathroom, stainless-steel kitchen, no appliances"],
+          ["Apple Cabin", "13\u00a0m²", R(apple), perM2("apple-cabins", "apple-5-8"), "Panoramic glass, luxury bathroom fittings"],
+          ["Nature Cabin", "21\u00a0m² + terrace", R(nature), perM2("nature-cabins"), "Fitted bathroom, polyurethane insulation, double glazing; kitchen, aircon and water heater not included"],
+          ["Glamping Capsule", "18.6\u00a0m²", R(capsule), perM2("glamping-capsules", "capsule-5-85"), "270° glazing, premium bathroom, geyser"],
         ],
       },
       {
@@ -873,7 +873,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h3", text: "The mid-range lands at or below the conventional band" },
       {
         type: "p",
-        text: `The [expandable homes](/expandable-homes) run from ${perM2("expandable-homes", "b20")} down to ${perM2("expandable-homes", "b40")} per square metre ex VAT as the size goes up. Ex VAT, both sizes come in under the R10 000–R15 000 band a conventional mid-range build is quoted at. ooba does not say whether its figures include VAT; if they do, the 37 m² sits at the bottom of the band once VAT is added to ours, and the 74 m² still comes in under it. Either way, they arrive with the bathroom, kitchen and services already installed.`,
+        text: `The [expandable homes](/expandable-homes) run from ${perM2("expandable-homes", "b20")} down to ${perM2("expandable-homes", "b40")} per square metre ex VAT as the size goes up. Ex VAT, both sizes come in under the R10\u00a0000–R15\u00a0000 band a conventional mid-range build is quoted at. ooba does not say whether its figures include VAT; if they do, the 37\u00a0m² sits at the bottom of the band once VAT is added to ours, and the 74\u00a0m² still comes in under it. Either way, they arrive with the bathroom, kitchen and services already installed.`,
       },
       {
         type: "img",
@@ -882,7 +882,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: `What tips the balance is [what is inside the number](/blog/what-is-included-in-a-prefab-house-price). That rate already includes 75 mm EPS insulated walls, vinyl flooring, double glazing, a fitted bathroom and factory-installed plumbing and electrics. A conventional R/m² construction rate is frequently quoted before some of those. Compare like with like and the expandable is usually ahead, by a margin rather than a multiple.`,
+        text: `What tips the balance is [what is inside the number](/blog/what-is-included-in-a-prefab-house-price). That rate already includes 75\u00a0mm EPS insulated walls, vinyl flooring, double glazing, a fitted bathroom and factory-installed plumbing and electrics. A conventional R/m² construction rate is frequently quoted before some of those. Compare like with like and the expandable is usually ahead, by a margin rather than a multiple.`,
       },
 
       { type: "h3", text: "The premium units cost more per square metre, and should" },
@@ -893,7 +893,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "callout",
         title: "The small-building penalty",
-        text: `Rand per square metre rises sharply as buildings get smaller, whichever way you build. A bathroom costs roughly the same whether it sits in 18 m² or 180 m², but in the small unit it is a much larger share of the total. This is why a 74 m² expandable is cheaper per square metre than a 37 m² one, and why comparing a tiny home's rate to a full house's rate flatters the house.`,
+        text: `Rand per square metre rises sharply as buildings get smaller, whichever way you build. A bathroom costs roughly the same whether it sits in 18\u00a0m² or 180\u00a0m², but in the small unit it is a much larger share of the total. This is why a 74\u00a0m² expandable is cheaper per square metre than a 37\u00a0m² one, and why comparing a tiny home's rate to a full house's rate flatters the house.`,
       },
 
       { type: "h2", text: "Where prefab wins, and it is not mainly price" },
@@ -937,7 +937,7 @@ export const blogPosts: BlogPost[] = [
     faqs: [
       {
         q: "Is prefab always cheaper than brick in South Africa?",
-        a: `No. Per square metre ex VAT, our expandable homes land at or below the R10 000 to R15 000 per square metre of a mid-range conventional build, our premium cabins and capsules sit well above it, and only the bare X-Fold shell is dramatically below. What prefab reliably beats is the timeline and the price certainty, not always the total.`,
+        a: `No. Per square metre ex VAT, our expandable homes land at or below the R10\u00a0000 to R15\u00a0000 per square metre of a mid-range conventional build, our premium cabins and capsules sit well above it, and only the bare X-Fold shell is dramatically below. What prefab reliably beats is the timeline and the price certainty, not always the total.`,
       },
       {
         q: "What is the cheapest way to build a house in South Africa?",
@@ -957,7 +957,7 @@ export const blogPosts: BlogPost[] = [
         title: "What it costs to build a house in South Africa",
         publisher: "ooba Home Loans",
         url: "https://www.ooba.co.za/resources/cost-to-build-a-house/",
-        note: "Source for the 2025 per-square-metre estimates by province. The R10 000 to R15 000 band used throughout this article is our rounding of where most provinces sit, not a figure ooba prints. ooba does not say whether these figures include VAT; our prices are ex VAT.",
+        note: "Source for the 2025 per-square-metre estimates by province. The R10\u00a0000 to R15\u00a0000 band used throughout this article is our rounding of where most provinces sit, not a figure ooba prints. ooba does not say whether these figures include VAT; our prices are ex VAT.",
         checked: "2026-11-19",
       },
       {
