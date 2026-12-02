@@ -146,7 +146,11 @@ export function HomesShowcase() {
             are what this section is selling. */}
         <Reveal delay={0.1} className="mt-12">
           <p className="mx-auto max-w-2xl text-center text-base leading-relaxed text-stone sm:text-[0.9375rem]">
-            People call these tiny houses, prefab or prefabricated houses, modular homes,{" "}
+            People call these tiny houses,{" "}
+            <Link href="/blog/modern-prefab-homes-south-africa" className={footnoteLink}>
+              prefab or prefabricated houses
+            </Link>
+            , modular homes,{" "}
             <Link href="/blog/mobile-homes-south-africa" className={footnoteLink}>
               mobile homes
             </Link>

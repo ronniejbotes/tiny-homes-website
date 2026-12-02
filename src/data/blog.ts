@@ -3860,6 +3860,121 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "modern-prefab-homes-south-africa",
+    seoTitle: `Modern Prefab Homes in South Africa: What to Check`,
+    title: `Modern prefab homes for a business: what to check behind the word`,
+    description:
+      `Buying modern prefab homes for staff, guests or an estate? Look past the photos: check the frame, walls, glazing and what arrives fitted, then compare.`,
+    datePublished: "2026-12-02",
+    keywords: [
+      "modern prefab homes south africa",
+      "modern prefab homes",
+      "modern prefab houses",
+    ],
+    imageProduct: "glamping-capsules",
+    leadImage: { src: "/images/products/glamping-capsules/detail-panoramic-glass.jpg", width: 1024, height: 1024, alt: "Product picture of a white Glamping Capsule's curved floor-to-ceiling glass wall, reflecting acacia trees and dry grass." },
+    readingMinutes: 5,
+    body: [
+      {
+        type: "p",
+        text: `"Modern" tells you how a prefab unit looks. It doesn't tell you how it's built, or what's inside it when it arrives. If you're buying units for staff, guests or a development, put the photos aside and ask every supplier for the written specification: the frame, the wall insulation, the windows and doors, and a plain list of what's fitted at the factory and what you arrange on site. Compare those lines across quotes, and get the same specification written against every unit you order.`,
+      },
+      {
+        type: "p",
+        text: `Here's what we'd look at, and how our own [modern prefab houses, cabins and capsules](/#homes) answer each question.`,
+      },
+      { type: "h2", text: `A styled picture isn't the specification` },
+      {
+        type: "p",
+        text: `Pictures sell a modern unit: the glass, the timber look, the furniture, the view. Some of what you see in a picture may not be part of the unit at all.`,
+      },
+      {
+        type: "p",
+        text: `Our own [nature cabin page](/nature-cabins) says so in plain words. Its pictures are styled: the wood stove, freestanding bath and timber-lined walls are not part of the standard cabin, and the specification on the page lists what is.`,
+      },
+      {
+        type: "img",
+        image: { src: "/images/products/nature-cabins/interior-fireplace-lounge.jpg", width: 1200, height: 896, alt: "Styled product picture of a Nature Cabin lounge with a wood stove, timber-lined walls, armchairs and a glass gable opening onto a deck." },
+        caption: `A styled picture: the wood stove and timber-lined walls are not part of the standard cabin.`,
+      },
+      {
+        type: "p",
+        text: `So ask every supplier the same thing about every picture you liked: which of these things are in the price? Then compare specification lists, not galleries. If a supplier hasn't given you a written specification, ask for it before you compare prices.`,
+      },
+      { type: "h2", text: `The frame and the walls` },
+      {
+        type: "p",
+        text: `The frame disappears behind the finishes, so get it in writing. Our [expandable homes](/expandable-homes) have a galvanised steel frame. The [X-Fold](/folding-homes) is steel-framed too, and the nature cabin puts a timber-look exterior over a steel frame.`,
+      },
+      {
+        type: "p",
+        text: `For the walls, "insulated" isn't an answer. Ask what the panels are insulated with. Ours differ by range. The X-Fold and the expandable home come with EPS-insulated panels as standard, EPS being [expanded polystyrene](/blog/what-is-included-in-a-prefab-house-price). The expandable home can be upgraded to polyurethane metal carved board, which insulates better than the standard panel and resists salt-air corrosion, so it's required on coastal sites. The nature cabin has polyurethane-insulated walls as standard, and every [glamping capsule](/glamping-capsules) has multi-layer insulation.`,
+      },
+      {
+        type: "p",
+        text: `Then tell the supplier where the units will stand. Our nature cabins and capsules are specified for salt air on quotation when they go to the coast, and our guide to [prefab homes on the coast](/blog/prefab-homes-coast-salt-air) covers what to ask for there.`,
+      },
+      { type: "h2", text: `The glass is the look, so ask what keeps the room comfortable` },
+      {
+        type: "p",
+        text: `Glass is what makes a unit look modern. Every capsule room is wrapped in floor-to-ceiling glazing. [Apple Cabins](/apple-cabins) lead with floor-to-ceiling panoramic glass. Nature cabins have glass windows and doors in aluminium frames. The expandable home has aluminium-framed windows with fly screens and a sliding glass entry door. The X-Fold, our plainest unit, has PVC windows, with aluminium frames as an upgrade. Each product page names the type of glazing in its specification.`,
+      },
+      {
+        type: "p",
+        text: `Ask what glazing is written on the quote and check it against that specification, then ask whether air conditioning is in the price. On some of our ranges it isn't: the nature cabin's price doesn't include air conditioning, a kitchen or a water heater, and on the capsules the kitchen and air conditioning are optional extras. If you're fitting out guest suites or staff rooms, find that line before you set a budget, not after.`,
+      },
+      { type: "h2", text: `What arrives fitted, and what you still arrange` },
+      {
+        type: "p",
+        text: `This is where units that look alike can differ the most. Here's ours, range by range:`,
+      },
+      {
+        type: "ul",
+        items: [
+          `Expandable homes: plumbing and electrics installed in the factory, a fitted bathroom, and a kitchen of basic stainless-steel cabinetry and a sink, with no appliances.`,
+          `X-Fold: wired for electricity, with no plumbing. A bathroom or wet room is added by a local installer.`,
+          `Nature cabins: a fully fitted bathroom. No kitchen, air conditioning or water heater.`,
+          `Glamping capsules: a bathroom with premium fittings, a geyser, plumbing, electrics, interior and exterior lighting, and what we call intelligent front-door access.`,
+          `Apple Cabins: bathroom fittings in every size, a kitchenette in the larger sizes, integrated lighting and plumbing, and smart-lock entry.`,
+        ],
+      },
+      {
+        type: "p",
+        text: `Words like "smart" and "intelligent" need a question of their own. Ask the supplier how guests or staff will actually get in, who manages access, and what the feature needs on site to work.`,
+      },
+      {
+        type: "p",
+        text: `Everything around the unit is a separate question. Treat the base it stands on, the connections to water, sewerage and power, council approval, transport to your site and VAT as outside the price until a quote says otherwise. Our guide to [what a prefab house price includes](/blog/what-is-included-in-a-prefab-house-price) goes through it item by item.`,
+      },
+      { type: "h2", text: `A modern unit needs the same paperwork as any building` },
+      {
+        type: "p",
+        text: `How a unit looks doesn't change the law. Under the [National Building Regulations and Building Standards Act](https://www.gov.za/sites/default/files/gcis_document/201504/act-103-1977.pdf), a building includes any structure used to accommodate people, whether it's temporary or permanent and whatever it's made of. Nobody may put up a building that needs plans without the local authority's prior written approval.`,
+      },
+      {
+        type: "p",
+        text: `The wiring has its own rule. The Department of Labour's [notes on the Electrical Installation Regulations](https://www.gov.za/sites/default/files/gcis_document/201409/35180gen258.pdf) say an electrical installation may not be connected to the supply unless a registered person has inspected and tested it and a certificate of compliance has been issued, and only a registered person may issue that certificate. That holds even for a unit that arrives wired.`,
+      },
+      {
+        type: "p",
+        text: `Our [building approval guide](/blog/building-approval-south-africa-what-you-need) sets out the routes. This is general information: your municipality decides what your site needs, and the legal questions belong with your own town planner or attorney.`,
+      },
+      { type: "h2", text: `Put the specification on every unit you order` },
+      {
+        type: "p",
+        text: `When you're buying for staff housing, a lodge or an estate, ask for the quotation to set out the specification of each unit, so what arrives matches what you approved. Our guide to [buying prefab buildings for a business](/blog/buying-prefab-buildings-for-a-business) covers the site questions to settle before you ask for that quote.`,
+      },
+      {
+        type: "p",
+        text: `If you'd like to check the finishes with your own eyes, [come and stand inside the units at our showroom](/contact#viewing) in Sunderland Ridge, Centurion. Walk in on a weekday; there's no appointment to book.`,
+      },
+      {
+        type: "p",
+        text: `When you're ready, email a [business enquiry](/contact#business) with your company name, what the units will be used for, where they'll go, how many you need and which ranges you're comparing, and we'll come back to you with a formal quotation.`,
+      },
+    ],
+  },
 ];
 
 /* ------------------------------------------------------------- accessors */
