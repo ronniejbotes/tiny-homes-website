@@ -28,16 +28,19 @@ const GUIDES: Record<string, string[]> = {
     "before-you-pay-a-deposit-on-a-tiny-home",
   ],
   "nature-cabins": [
+    "adding-guest-suites-to-a-lodge",
     "start-a-glamping-business-south-africa",
     "off-grid-tiny-home-south-africa",
     "where-can-you-put-a-housing-pod",
   ],
   "apple-cabins": [
+    "adding-guest-suites-to-a-lodge",
     "housing-pod-cost-south-africa",
     "start-a-glamping-business-south-africa",
     "off-grid-tiny-home-south-africa",
   ],
   "glamping-capsules": [
+    "adding-guest-suites-to-a-lodge",
     "start-a-glamping-business-south-africa",
     "off-grid-tiny-home-south-africa",
     "housing-pod-cost-south-africa",
