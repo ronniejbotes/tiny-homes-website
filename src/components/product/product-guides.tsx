@@ -35,12 +35,14 @@ const GUIDES: Record<string, string[]> = {
   ],
   "apple-cabins": [
     "adding-guest-suites-to-a-lodge",
+    "modern-prefab-homes-south-africa",
     "housing-pod-cost-south-africa",
     "start-a-glamping-business-south-africa",
     "off-grid-tiny-home-south-africa",
   ],
   "glamping-capsules": [
     "adding-guest-suites-to-a-lodge",
+    "modern-prefab-homes-south-africa",
     "start-a-glamping-business-south-africa",
     "off-grid-tiny-home-south-africa",
     "housing-pod-cost-south-africa",
