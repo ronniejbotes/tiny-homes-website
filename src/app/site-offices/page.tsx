@@ -262,7 +262,7 @@ export default function SiteOfficesPage() {
           <SectionHeading
             id="office-units"
             eyebrow="Pick by the job"
-            title="Which unit should be your office?"
+            title="Which unit should be your site or farm office?"
             intro="A room for the plans and the laptop, or a building with its own toilet and kitchen. The four sizes below, side by side."
           />
 
