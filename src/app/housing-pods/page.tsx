@@ -207,7 +207,7 @@ export default function HousingPodsPage() {
                 <p>
                   A housing pod is a small, self-contained living unit built in a factory and
                   delivered finished, rather than built up on your site brick by brick. It
-                  arrives on a truck, it is craned or rolled into position on a prepared
+                  arrives on a truck, it is craned into position on a prepared
                   base, and it is connected to water and power. That is the whole idea: the
                   building work happens somewhere else.
                 </p>
@@ -473,7 +473,7 @@ export default function HousingPodsPage() {
             {[
               {
                 h: "Can a truck reach the spot?",
-                p: "A pod is delivered whole. Every one of these ranges except the X-Fold arrives as a finished unit that has to be lifted or rolled into its final position (the X-Fold arrives folded flat, but it too comes off the truck by crane or forklift), so the route in (gate width, overhead cables, slope, soft ground) decides as much as the plot itself. Send us photos of the access and we will tell you before you order, not after.",
+                p: "A pod is delivered whole. Every one of these ranges arrives on a crane truck and is lifted into its final position (the X-Fold folded flat, the rest as finished units), so the route in (gate width, overhead cables, slope, soft ground) decides as much as the plot itself. Send us photos of the access and we will tell you before you order, not after.",
               },
               {
                 h: "What is the base standing on?",

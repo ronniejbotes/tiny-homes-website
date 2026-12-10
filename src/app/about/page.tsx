@@ -375,7 +375,7 @@ export default function AboutPage() {
                 <div>
                   <h3 className="font-display text-xl">Delivery, quoted for your site</h3>
                   <p className="mt-1.5 leading-relaxed text-cream/70">
-                    Coast, bushveld or mountains: if a truck and crane can reach it, we can
+                    Coast, bushveld or mountains: if a crane truck can reach it, we can
                     put a home on it. Your delivery cost is confirmed with your formal quote,
                     based on distance and site accessibility.
                   </p>

@@ -488,7 +488,7 @@ export default function SiteOfficesPage() {
               },
               {
                 h: "Prepare the ground",
-                p: "Each unit stands on a level concrete slab or properly levelled precast plinths, and the truck has to get close. X-Folds come off the truck by crane or forklift, which we arrange and quote with the delivery. An expandable unit arrives as one module.",
+                p: "Each unit stands on a level concrete slab or properly levelled precast plinths, and the crane truck has to get close. Every unit comes off a crane truck, which we arrange and quote with the delivery. An expandable unit arrives as one module.",
               },
               {
                 h: "Bring power, and water if needed",

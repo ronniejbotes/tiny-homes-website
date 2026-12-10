@@ -62,7 +62,7 @@ export const siteOfficeFaqs: ProductFaq[] = [
   },
   {
     q: "How quickly can a site office be working?",
-    a: `Allow around ${site.leadTimeDays} days from deposit to move-in. On delivery day, an X-Fold is offloaded by crane or forklift and two workers unfold it in minutes, so the office can open the day it lands. The 6m (37 m²) and 12m (74 m²) expandable units open out on site within hours. Connecting the wiring needs a certificate of compliance from a registered electrician.`,
+    a: `Allow around ${site.leadTimeDays} days from deposit to move-in. On delivery day, an X-Fold comes off a crane truck and two workers unfold it in minutes, so the office can open the day it lands. The 6m (37 m²) and 12m (74 m²) expandable units open out on site within hours. Connecting the wiring needs a certificate of compliance from a registered electrician.`,
   },
   {
     q: "Can a site office move to the next job?",

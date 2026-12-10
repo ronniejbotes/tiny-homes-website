@@ -35,7 +35,7 @@ export function DeliveryCoverage() {
               All nine South African provinces
             </h3>
             <p className="mt-3 text-base leading-relaxed text-stone sm:text-[0.9375rem]">
-              From Cape Town and the Garden Route to the Limpopo bushveld. If a truck and a crane can reach the
+              From Cape Town and the Garden Route to the Limpopo bushveld. If a crane truck can reach the
               site, we can put a home on it.
             </p>
             <Stagger as="ul" className="mt-6 flex flex-wrap gap-2.5">

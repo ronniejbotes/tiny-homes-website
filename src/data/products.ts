@@ -259,7 +259,7 @@ export const products: Product[] = [
     faqs: [
       {
         q: "How long does it take to set up an X-Fold?",
-        a: "Minutes, not days. We arrange the crane or forklift that offloads the unit, quoted with your delivery, then two workers unfold and secure it in four simple steps: walls, windows, door and electrics arrive already installed.",
+        a: "Minutes, not days. It arrives on a crane truck, which we arrange and quote with your delivery, then two workers unfold and secure it in four simple steps: walls, windows, door and electrics arrive already installed.",
       },
       {
         q: "What foundation does an X-Fold need?",

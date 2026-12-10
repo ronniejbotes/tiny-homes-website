@@ -69,6 +69,6 @@ export const staffFaqs: ProductFaq[] = [
   },
   {
     q: "Do you deliver staff units to remote sites?",
-    a: `We deliver to all nine provinces, and across the border into ${countryList}, quoted per project. Delivery is quoted for your site on distance and access, and for a multi-unit order we quote it for the whole order. X-Folds travel flat and are offloaded by crane or forklift, which we arrange and quote with the delivery. Expandable homes arrive as a module and need a truck close by.`,
+    a: `We deliver to all nine provinces, and across the border into ${countryList}, quoted per project. Delivery is quoted for your site on distance and access, and for a multi-unit order we quote it for the whole order. Every unit arrives on a crane truck, which we arrange and quote with the delivery: X-Folds travel flat, and expandable homes arrive as a module.`,
   },
 ];

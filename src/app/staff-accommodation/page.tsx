@@ -603,7 +603,7 @@ export default function StaffAccommodationPage() {
               },
               {
                 h: "Get the site ready",
-                p: "Every unit needs its own level concrete slab or properly levelled precast plinths. A truck has to reach the spot. X-Folds arrive flat and are offloaded by crane or forklift, which we arrange and quote with the delivery. Expandable homes arrive as a module and need a truck close by.",
+                p: "Every unit needs its own level concrete slab or properly levelled precast plinths. A crane truck has to reach the spot: every unit arrives on one, which we arrange and quote with the delivery. X-Folds arrive flat, and expandable homes arrive as a module.",
               },
               {
                 h: "Bring the services",

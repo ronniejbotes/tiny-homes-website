@@ -536,7 +536,7 @@ export const blogPosts: BlogPost[] = [
         type: "ol",
         items: [
           `**You need storage, not a room.** If nobody will sit in it, insulation and finishes are money spent on nothing. Buy a wendy house.`,
-          `**Nothing can reach the site.** Pods arrive whole and have to be lifted or rolled into place. A steep, narrow or overgrown approach can make delivery impossible, and something assembled on site is then the only option. The X-Fold helps a little (it arrives folded flat and unfolds on site), but it still comes off the truck by crane or forklift, so every range needs a way in.`,
+          `**Nothing can reach the site.** Pods arrive whole on a crane truck and have to be lifted into place. A steep, narrow or overgrown approach can make delivery impossible, and something assembled on site is then the only option. The X-Fold helps a little (it arrives folded flat and unfolds on site), but it still comes off a crane truck, so every range needs a way in.`,
           `**Your budget is genuinely fixed below the entry price.** Do not stretch to the cheapest pod by cutting the groundwork or the connections. A well-built wendy house on a proper base beats a pod standing on an inadequate one.`,
         ],
       },
@@ -718,7 +718,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: `Every range here except the X-Fold arrives as a finished unit that has to be lifted or rolled into its final position. The X-Fold arrives folded flat, but it still comes off the truck by crane or forklift. The truck has to get close enough, and the unit has to travel the last stretch. Things that end deliveries:`,
+        text: `Every range here arrives on a crane truck and has to be lifted into its final position: the X-Fold folded flat, the rest as finished units. The crane truck has to get close enough, and the unit has to travel the last stretch. Things that end deliveries:`,
       },
       {
         type: "ul",
@@ -914,7 +914,7 @@ export const blogPosts: BlogPost[] = [
           `**You want a specific layout.** Prefab is catalogue-shaped. If the space has to fit an awkward site or an exact brief, conventional building does that and a factory unit does not.`,
           `**You are already building.** If contractors are on site for a larger project, adding a room to that scope is often cheaper than a separate delivered unit with its own transport and groundwork.`,
           `**You need bond finance.** More banks will lend against conventional construction than against a prefab structure. We have written it up separately in [can you get a home loan for a prefab home](/blog/prefab-home-finance-south-africa).`,
-          `**Access is impossible.** If a truck and crane cannot reach the spot, the delivered-unit model does not work at any price.`,
+          `**Access is impossible.** If a crane truck cannot reach the spot, the delivered-unit model does not work at any price.`,
         ],
       },
 
@@ -1714,7 +1714,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "ol",
         items: [
-          `**Access for the delivery.** X-Folds arrive flat on a truck and are offloaded by crane or forklift, which we arrange and quote with the delivery. Expandables arrive as a module and need a truck close by.`,
+          `**Access for the delivery.** Every unit arrives on a crane truck, which we arrange and quote with the delivery, and it has to get close: X-Folds arrive flat, expandables as a module.`,
           `**Ground and base.** Level slab or properly levelled plinths, per unit. On a temporary site this is still not optional: a unit standing out of level does not close properly.`,
           `**Ablutions and services**, per the section above. Settle this first.`,
           `**Approval.** Even temporary staff accommodation can be a land-use and building question. Ask the local authority.`,
@@ -2016,7 +2016,7 @@ export const blogPosts: BlogPost[] = [
           `**Finance is harder.** Some major South African banks do not currently bond prefabricated structures at all. If you need a bond rather than cash or third-party finance, check this before anything else.`,
           `**It is not automatically cheaper.** Per square metre ex VAT, our [expandable homes](/expandable-homes) land at or below the R10 000 to R15 000 per square metre we use for a mid-range conventional build, but our premium cabins and capsules sit well above it. Our prices exclude VAT, and the published figures behind that band do not say whether they include it. We ran our own numbers against conventional rates in [is a prefab home cheaper than building](/blog/is-a-prefab-home-cheaper-than-building), and the answer is "sometimes".`,
           `**Catalogue sizes.** You choose from what exists. If the space has to be a specific shape, this is the wrong product.`,
-          `**Delivery access can kill it.** Every range except the X-Fold arrives whole and must be lifted or rolled into place, and the X-Fold still needs a crane or forklift to come off the truck. Gate width, cables, slope and soft ground decide feasibility, and no amount of budget fixes a site a truck cannot reach.`,
+          `**Delivery access can kill it.** Every unit, the X-Fold included, arrives on a crane truck and must be lifted into place. Gate width, cables, slope and soft ground decide feasibility, and no amount of budget fixes a site a truck cannot reach.`,
           `**Resale data is thinner.** Valuers and insurers have less to go on. A relocatable unit on plinths is treated differently from a fixed, approved dwelling, by everyone.`,
           `**Approval is not automatically avoided.** A permanently founded prefab dwelling generally faces the same municipal approval as any other dwelling. The lighter route exists only for genuinely temporary structures, and it is time-limited.`,
           `**Extras add up.** The advertised price is factory-gate. Transport, groundwork and service connections are yours, and on a distant or awkward site they are not small.`,
@@ -3141,7 +3141,7 @@ export const blogPosts: BlogPost[] = [
           `Phone building control in the municipality where it is going, and have the approval or temporary authorisation in place before anything else.`,
           `Get the new base ready. An X-Fold needs a level concrete slab or properly levelled precast plinths, just as it did at the first site.`,
           `Have the power disconnected. Unless someone added a bathroom on site, an X-Fold has power and nothing else to undo.`,
-          `Fold it down and lift it onto the truck. That takes a crane or a forklift, with room to use it, at both ends.`,
+          `Fold it down and lift it onto the truck. That takes a crane truck, with room to use it, at both ends.`,
           `Set it on the new base, unfold it and have it reconnected.`,
         ],
       },
@@ -3157,7 +3157,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "What does the truck need at each end?" },
       {
         type: "p",
-        text: `Room to work, at both addresses. The truck has to reach the spot, and the crane or forklift needs space to lift. Our guide on [where you can put a housing pod](/blog/where-can-you-put-a-housing-pod) covers what stops a delivery at the gate, from narrow driveways to overhead cables. Every one of those checks applies again on the way out.`,
+        text: `Room to work, at both addresses. The crane truck has to reach the spot, with space to lift. Our guide on [where you can put a housing pod](/blog/where-can-you-put-a-housing-pod) covers what stops a delivery at the gate, from narrow driveways to overhead cables. Every one of those checks applies again on the way out.`,
       },
       {
         type: "p",
@@ -3181,7 +3181,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "What do we do, and what do you arrange?" },
       {
         type: "p",
-        text: `We deliver to all nine provinces and quote each delivery for its address, because distance and access set the cost. For an X-Fold, we arrange the crane or forklift that offloads it and quote it with the delivery. If you would rather not organise the groundwork yourself, ask about our turnkey service.`,
+        text: `We deliver to all nine provinces and quote each delivery for its address, because distance and access set the cost. Every unit comes on a crane truck, which we arrange and quote with the delivery. If you would rather not organise the groundwork yourself, ask about our turnkey service.`,
       },
       {
         type: "p",
@@ -3537,7 +3537,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "ol",
         items: [
-          `**How a truck gets in.** X-Folds arrive flat on a truck and are offloaded by crane or forklift. Expandable homes arrive as a module and need a truck close by. Nature cabins come on an oversized cargo truck, so if the road in is a track that needs an off-road vehicle, the cabin can't be delivered there.`,
+          `**How a truck gets in.** Every unit arrives on a crane truck, which has to get close: X-Folds arrive flat, and expandable homes as a module. Nature cabins come on an oversized cargo truck, so if the road in is a track that needs an off-road vehicle, the cabin can't be delivered there.`,
           `**What each unit stands on.** A level slab or properly levelled plinths for every unit. On a temporary site too: a unit that stands out of level doesn't close properly.`,
           `**Which services are ready, and who's doing them.** Ask us what has to be ready on site before delivery for the range you're buying, and put the groundwork on your programme from the start.`,
         ],
