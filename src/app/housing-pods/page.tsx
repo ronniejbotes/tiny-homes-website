@@ -22,6 +22,7 @@ import { formatZAR } from "@/lib/format";
 import { site } from "@/lib/site";
 import { BUSINESS_ENQUIRY_HREF, VIEWING_HREF } from "@/lib/enquiry";
 import { podFaqs } from "./faqs";
+import { RichText } from "@/components/blog/rich-text";
 
 /**
  * /housing-pods — the hub page for the pod vocabulary.
@@ -441,7 +442,7 @@ export default function HousingPodsPage() {
                       {notAPod && (
                         <p className="mt-4 rounded-2xl border border-border bg-cream px-5 py-4 text-sm leading-relaxed text-stone">
                           <span className="font-medium text-ink">Straight answer: </span>
-                          {notAPod}
+                          <RichText text={notAPod} />
                         </p>
                       )}
                       <Link
